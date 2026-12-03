@@ -1,9 +1,560 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>For Maya, with love ♡</title><style>
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#190e20;color:#fff4f5;font-family:Georgia,serif;text-align:center;overflow-x:hidden}body:before{content:'';position:fixed;inset:0;background:radial-gradient(ellipse at 20% 20%,#65233e88,transparent 55%),radial-gradient(ellipse at 80% 80%,#923d6655,transparent 60%);z-index:-1}section{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:65px 24px;position:relative}h1{font-size:clamp(64px,15vw,150px);font-weight:400;margin:12px 0;color:#ffb6ce;text-shadow:0 0 45px #ef639b66}h2{font-size:clamp(32px,7vw,56px);font-weight:400;color:#ffd0dd;margin:16px 0}p{font-size:clamp(18px,4vw,23px);line-height:1.85;max-width:660px;margin:12px auto}.eyebrow{font:12px Arial,sans-serif;letter-spacing:5px;text-transform:uppercase;color:#f4a8c0}button,a.next{display:inline-block;border:1px solid #ffc0d288;border-radius:40px;padding:15px 28px;background:#ffb3cb;color:#42152a;font:600 14px Arial,sans-serif;cursor:pointer;text-decoration:none;margin-top:30px;transition:.3s}button:hover,a.next:hover{transform:translateY(-3px);box-shadow:0 0 30px #ff8cb477}.heart{font-size:55px;color:#ff91b5;animation:beat 2s infinite}@keyframes beat{50%{transform:scale(1.17)}}.card{background:#ffffff0b;border:1px solid #ffc0d22b;border-radius:24px;padding:28px;max-width:700px;width:100%;backdrop-filter:blur(8px)}.reasons{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;width:min(700px,100%);margin-top:24px}.reasons button{margin:0;min-height:125px;border-radius:20px;background:#ffffff0c;color:#ffd0dd;font:18px Georgia;line-height:1.5;padding:20px}.reasons button.open{background:#78334e88}.float{position:fixed;bottom:-50px;pointer-events:none;color:#f7a3bf;animation:rise linear forwards;z-index:5}@keyframes rise{to{transform:translate(var(--drift),-115vh) rotate(35deg);opacity:0}}#letter{display:none;margin-top:30px}#letter.show{display:block;animation:appear 1s both}@keyframes appear{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}.signature{font-style:italic;color:#ffb3cb}.small{font:12px Arial;letter-spacing:2px;color:#d9a1b7;margin-top:40px}@media(max-width:480px){.reasons{grid-template-columns:1fr}.reasons button{min-height:85px}}@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;scroll-behavior:auto!important}.float{display:none}}
-</style></head><body>
-<section id="start"><div class="heart">♡</div><div class="eyebrow">A little corner of the world, just for you</div><h1>Maya</h1><p>Of all the things I could have made today, I wanted to make something that would put a smile on your beautiful face.</p><a class="next" href="#special">Come with me ♡</a></section>
-<section id="special"><div class="eyebrow">01 — A little reminder</div><h2>You are something special.</h2><p>There is something beautiful about you that goes beyond the way you look. It is the thought of you, the warmth your name carries, and the little smile that comes with it.</p><p>You deserve to be admired without having to ask, appreciated without having to prove anything, and loved without having to be anything other than yourself.</p><a class="next" href="#reasons">There is more...</a></section>
-<section id="reasons"><div class="eyebrow">02 — Just for Maya</div><h2>Six little pieces of love</h2><p>Tap each heart. Every one holds something for you.</p><div class="reasons"><button data-msg="Your smile deserves a thousand reasons to stay.">♡ 01</button><button data-msg="You deserve tenderness, even on your hardest days.">♡ 02</button><button data-msg="You are beautiful without needing to be perfect.">♡ 03</button><button data-msg="I hope life gives you the same warmth I wish for you.">♡ 04</button><button data-msg="Never forget how worthy you are of genuine love.">♡ 05</button><button data-msg="If this page makes you smile, making it was worth every second.">♡ 06</button></div><a class="next" href="#wish">One more thing ♡</a></section>
-<section id="wish"><div class="eyebrow">03 — My wish for you</div><h2>If I could give you anything...</h2><p>I would give you peaceful nights, beautiful mornings, endless reasons to laugh, and the kind of happiness that stays long after the moment has passed.</p><p>I would remind you on every difficult day that you matter, that you are enough, and that this world has a little more beauty because you are in it.</p><a class="next" href="#last">Open your letter</a></section>
-<section id="last"><div class="heart">♥</div><h2>For you, always with warmth.</h2><button id="open" aria-expanded="false" aria-controls="letter">Open my heart 💌</button><div class="card" id="letter"><h2>Dear Maya,</h2><p>I hope you never underestimate how special you are. If words could become flowers, I would fill an entire garden for you. If affection could become stars, I would give you a sky that never goes dark.</p><p>I made this little page because sometimes ordinary words do not feel like enough. I wanted you to have something you could return to whenever you needed a smile or a gentle reminder of how wonderful you are.</p><p>May your heart always find peace, may your eyes always have a reason to sparkle, and may you receive all the love and kindness you deserve.</p><p class="signature">With so much love, just for you. ♡</p></div><div class="small">MADE WITH AFFECTION · EXCLUSIVELY FOR MAYA</div><a class="next" href="#start">Relive the little moments</a></section>
-<script>function heart(){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;const e=document.createElement('span');e.className='float';e.textContent=Math.random()>.5?'♡':'♥';e.style.left=Math.random()*100+'vw';e.style.fontSize=12+Math.random()*22+'px';e.style.opacity=.3+Math.random()*.4;e.style.setProperty('--drift',(Math.random()-.5)*150+'px');e.style.animationDuration=5+Math.random()*6+'s';document.body.append(e);setTimeout(()=>e.remove(),11500)}setInterval(heart,650);document.querySelectorAll('[data-msg]').forEach(b=>b.addEventListener('click',()=>{b.textContent=b.dataset.msg;b.classList.add('open');for(let i=0;i<5;i++)heart()}));document.getElementById('open').addEventListener('click',function(){document.getElementById('letter').classList.add('show');this.setAttribute('aria-expanded','true');this.textContent='All my love, Maya ♡';for(let i=0;i<25;i++)heart();document.getElementById('letter').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'})});</script></body></html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For Maya, with love ♡</title>
+
+<style>
+*{box-sizing:border-box}
+
+html{
+    scroll-behavior:smooth;
+    scroll-padding-top:110px;
+}
+
+body{
+    margin:0;
+    background:#190e20;
+    color:#fff4f5;
+    font-family:Georgia,serif;
+    text-align:center;
+    overflow-x:hidden;
+}
+
+body:before{
+    content:'';
+    position:fixed;
+    inset:0;
+    background:radial-gradient(ellipse at 20% 20%,#65233e88,transparent 55%),radial-gradient(ellipse at 80% 80%,#923d6655,transparent 60%);
+    z-index:-1;
+}
+
+/* GLOWING NEW PAGE ANNOUNCEMENT */
+
+.new-page-banner{
+    position:fixed;
+    top:12px;
+    left:50%;
+    transform:translateX(-50%);
+    width:calc(100% - 28px);
+    max-width:540px;
+    z-index:9999;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    gap:6px;
+    padding:13px 18px;
+    border:1px solid #ff9fbe;
+    border-radius:18px;
+    background:linear-gradient(135deg,#42162f,#78334e,#42162f);
+    color:#fff4f5;
+    text-decoration:none;
+    backdrop-filter:blur(15px);
+    -webkit-backdrop-filter:blur(15px);
+    animation:bannerGlow 2.5s ease-in-out infinite;
+    transition:background .3s;
+}
+
+.new-page-banner:hover{
+    background:linear-gradient(135deg,#78334e,#a44368,#78334e);
+}
+
+.new-page-label{
+    font:600 10px Arial,sans-serif;
+    letter-spacing:3px;
+    color:#ffc0d5;
+    text-transform:uppercase;
+}
+
+.new-page-title{
+    font-size:clamp(16px,4vw,21px);
+    color:#fff4f5;
+    text-shadow:0 0 15px #ff8cb4;
+}
+
+.new-page-hint{
+    font:11px Arial,sans-serif;
+    letter-spacing:1px;
+    color:#ffc0d5;
+}
+
+.sparkle{
+    display:inline-block;
+    color:#ffd0dd;
+    animation:sparkleGlow 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes bannerGlow{
+    0%,100%{
+        box-shadow:
+        0 0 12px #ff69a066,
+        0 0 25px #ff69a044,
+        inset 0 0 10px #ff91b522;
+    }
+
+    50%{
+        box-shadow:
+        0 0 25px #ff69a0bb,
+        0 0 50px #ff69a077,
+        inset 0 0 20px #ff91b544;
+    }
+}
+
+@keyframes sparkleGlow{
+    from{
+        opacity:.5;
+        transform:scale(.85);
+    }
+
+    to{
+        opacity:1;
+        transform:scale(1.2);
+    }
+}
+
+/* ORIGINAL PAGE DESIGN */
+
+section{
+    min-height:100svh;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    padding:65px 24px;
+    position:relative;
+}
+
+#start{
+    padding-top:145px;
+}
+
+h1{
+    font-size:clamp(64px,15vw,150px);
+    font-weight:400;
+    margin:12px 0;
+    color:#ffb6ce;
+    text-shadow:0 0 45px #ef639b66;
+}
+
+h2{
+    font-size:clamp(32px,7vw,56px);
+    font-weight:400;
+    color:#ffd0dd;
+    margin:16px 0;
+}
+
+p{
+    font-size:clamp(18px,4vw,23px);
+    line-height:1.85;
+    max-width:660px;
+    margin:12px auto;
+}
+
+.eyebrow{
+    font:12px Arial,sans-serif;
+    letter-spacing:5px;
+    text-transform:uppercase;
+    color:#f4a8c0;
+}
+
+button,a.next{
+    display:inline-block;
+    border:1px solid #ffc0d288;
+    border-radius:40px;
+    padding:15px 28px;
+    background:#ffb3cb;
+    color:#42152a;
+    font:600 14px Arial,sans-serif;
+    cursor:pointer;
+    text-decoration:none;
+    margin-top:30px;
+    transition:.3s;
+}
+
+button:hover,a.next:hover{
+    transform:translateY(-3px);
+    box-shadow:0 0 30px #ff8cb477;
+}
+
+.heart{
+    font-size:55px;
+    color:#ff91b5;
+    animation:beat 2s infinite;
+}
+
+@keyframes beat{
+    50%{
+        transform:scale(1.17);
+    }
+}
+
+.card{
+    background:#ffffff0b;
+    border:1px solid #ffc0d22b;
+    border-radius:24px;
+    padding:28px;
+    max-width:700px;
+    width:100%;
+    backdrop-filter:blur(8px);
+}
+
+.reasons{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:14px;
+    width:min(700px,100%);
+    margin-top:24px;
+}
+
+.reasons button{
+    margin:0;
+    min-height:125px;
+    border-radius:20px;
+    background:#ffffff0c;
+    color:#ffd0dd;
+    font:18px Georgia;
+    line-height:1.5;
+    padding:20px;
+}
+
+.reasons button.open{
+    background:#78334e88;
+}
+
+.float{
+    position:fixed;
+    bottom:-50px;
+    pointer-events:none;
+    color:#f7a3bf;
+    animation:rise linear forwards;
+    z-index:5;
+}
+
+@keyframes rise{
+    to{
+        transform:translate(var(--drift),-115vh) rotate(35deg);
+        opacity:0;
+    }
+}
+
+#letter{
+    display:none;
+    margin-top:30px;
+}
+
+#letter.show{
+    display:block;
+    animation:appear 1s both;
+}
+
+@keyframes appear{
+    from{
+        opacity:0;
+        transform:translateY(15px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.signature{
+    font-style:italic;
+    color:#ffb3cb;
+}
+
+.small{
+    font:12px Arial;
+    letter-spacing:2px;
+    color:#d9a1b7;
+    margin-top:40px;
+}
+
+@media(max-width:480px){
+
+    .reasons{
+        grid-template-columns:1fr;
+    }
+
+    .reasons button{
+        min-height:85px;
+    }
+
+    .new-page-banner{
+        top:8px;
+        padding:12px 10px;
+    }
+
+    .new-page-label{
+        letter-spacing:2px;
+    }
+}
+
+@media(prefers-reduced-motion:reduce){
+
+    *,*::before{
+        animation:none!important;
+        scroll-behavior:auto!important;
+    }
+
+    .float{
+        display:none;
+    }
+
+    .new-page-banner{
+        box-shadow:0 0 25px #ff69a077;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- PERMANENT GLOWING ANNOUNCEMENT WITH WORKING LINK -->
+
+<a class="new-page-banner"
+   href="https://zohaibinfosec-cpu.github.io/yup-thats-for-you/updated-Message.html">
+
+    <span class="new-page-label">
+        <span class="sparkle">✦</span>
+        A new page has been added
+        <span class="sparkle">✦</span>
+    </span>
+
+    <span class="new-page-title">
+        Something new for you, Maya ♡
+    </span>
+
+    <span class="new-page-hint">
+        Tap to discover →
+    </span>
+
+</a>
+
+<!-- ORIGINAL PAGE -->
+
+<section id="start">
+
+    <div class="heart">♡</div>
+
+    <div class="eyebrow">
+        A little corner of the world, just for you
+    </div>
+
+    <h1>Maya</h1>
+
+    <p>
+        Of all the things I could have made today, I wanted to make something that would put a smile on your beautiful face.
+    </p>
+
+    <a class="next" href="#special">
+        Come with me ♡
+    </a>
+
+</section>
+
+<section id="special">
+
+    <div class="eyebrow">
+        01 — A little reminder
+    </div>
+
+    <h2>You are something special.</h2>
+
+    <p>
+        There is something beautiful about you that goes beyond the way you look. It is the thought of you, the warmth your name carries, and the little smile that comes with it.
+    </p>
+
+    <p>
+        You deserve to be admired without having to ask, appreciated without having to prove anything, and loved without having to be anything other than yourself.
+    </p>
+
+    <a class="next" href="#reasons">
+        There is more...
+    </a>
+
+</section>
+
+<section id="reasons">
+
+    <div class="eyebrow">
+        02 — Just for Maya
+    </div>
+
+    <h2>Six little pieces of love</h2>
+
+    <p>
+        Tap each heart. Every one holds something for you.
+    </p>
+
+    <div class="reasons">
+
+        <button data-msg="Your smile deserves a thousand reasons to stay.">
+            ♡ 01
+        </button>
+
+        <button data-msg="You deserve tenderness, even on your hardest days.">
+            ♡ 02
+        </button>
+
+        <button data-msg="You are beautiful without needing to be perfect.">
+            ♡ 03
+        </button>
+
+        <button data-msg="I hope life gives you the same warmth I wish for you.">
+            ♡ 04
+        </button>
+
+        <button data-msg="Never forget how worthy you are of genuine love.">
+            ♡ 05
+        </button>
+
+        <button data-msg="If this page makes you smile, making it was worth every second.">
+            ♡ 06
+        </button>
+
+    </div>
+
+    <a class="next" href="#wish">
+        One more thing ♡
+    </a>
+
+</section>
+
+<section id="wish">
+
+    <div class="eyebrow">
+        03 — My wish for you
+    </div>
+
+    <h2>If I could give you anything...</h2>
+
+    <p>
+        I would give you peaceful nights, beautiful mornings, endless reasons to laugh, and the kind of happiness that stays long after the moment has passed.
+    </p>
+
+    <p>
+        I would remind you on every difficult day that you matter, that you are enough, and that this world has a little more beauty because you are in it.
+    </p>
+
+    <a class="next" href="#last">
+        Open your letter
+    </a>
+
+</section>
+
+<section id="last">
+
+    <div class="heart">♥</div>
+
+    <h2>For you, always with warmth.</h2>
+
+    <button id="open"
+            aria-expanded="false"
+            aria-controls="letter">
+        Open my heart 💌
+    </button>
+
+    <div class="card" id="letter">
+
+        <h2>Dear Maya,</h2>
+
+        <p>
+            I hope you never underestimate how special you are. If words could become flowers, I would fill an entire garden for you. If affection could become stars, I would give you a sky that never goes dark.
+        </p>
+
+        <p>
+            I made this little page because sometimes ordinary words do not feel like enough. I wanted you to have something you could return to whenever you needed a smile or a gentle reminder of how wonderful you are.
+        </p>
+
+        <p>
+            May your heart always find peace, may your eyes always have a reason to sparkle, and may you receive all the love and kindness you deserve.
+        </p>
+
+        <p class="signature">
+            With so much love, just for you. ♡
+        </p>
+
+    </div>
+
+    <div class="small">
+        MADE WITH AFFECTION · EXCLUSIVELY FOR MAYA
+    </div>
+
+    <a class="next" href="#start">
+        Relive the little moments
+    </a>
+
+</section>
+
+<script>
+
+function heart(){
+
+    if(matchMedia('(prefers-reduced-motion: reduce)').matches)
+        return;
+
+    const e=document.createElement('span');
+
+    e.className='float';
+
+    e.textContent=Math.random()>.5?'♡':'♥';
+
+    e.style.left=Math.random()*100+'vw';
+
+    e.style.fontSize=12+Math.random()*22+'px';
+
+    e.style.opacity=.3+Math.random()*.4;
+
+    e.style.setProperty(
+        '--drift',
+        (Math.random()-.5)*150+'px'
+    );
+
+    e.style.animationDuration=5+Math.random()*6+'s';
+
+    document.body.append(e);
+
+    setTimeout(()=>e.remove(),11500);
+}
+
+setInterval(heart,650);
+
+document.querySelectorAll('[data-msg]').forEach(b=>
+    b.addEventListener('click',()=>{
+
+        b.textContent=b.dataset.msg;
+
+        b.classList.add('open');
+
+        for(let i=0;i<5;i++)heart();
+
+    })
+);
+
+document.getElementById('open').addEventListener('click',function(){
+
+    document.getElementById('letter').classList.add('show');
+
+    this.setAttribute('aria-expanded','true');
+
+    this.textContent='All my love, Maya ♡';
+
+    for(let i=0;i<25;i++)heart();
+
+    document.getElementById('letter').scrollIntoView({
+        behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',
+        block:'center'
+    });
+
+});
+
+</script>
+
+</body>
+</html>
