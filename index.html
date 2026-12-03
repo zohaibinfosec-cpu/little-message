@@ -11,7 +11,7 @@
 
 html{
     scroll-behavior:smooth;
-    scroll-padding-top:110px;
+    scroll-padding-top:120px;
 }
 
 body{
@@ -27,11 +27,13 @@ body:before{
     content:'';
     position:fixed;
     inset:0;
-    background:radial-gradient(ellipse at 20% 20%,#65233e88,transparent 55%),radial-gradient(ellipse at 80% 80%,#923d6655,transparent 60%);
+    background:
+        radial-gradient(ellipse at 20% 20%,#65233e88,transparent 55%),
+        radial-gradient(ellipse at 80% 80%,#923d6655,transparent 60%);
     z-index:-1;
 }
 
-/* GLOWING NEW PAGE ANNOUNCEMENT */
+/* PERMANENT GLOWING NEW WEBSITE BANNER */
 
 .new-page-banner{
     position:fixed;
@@ -90,16 +92,16 @@ body:before{
 @keyframes bannerGlow{
     0%,100%{
         box-shadow:
-        0 0 12px #ff69a066,
-        0 0 25px #ff69a044,
-        inset 0 0 10px #ff91b522;
+            0 0 12px #ff69a066,
+            0 0 25px #ff69a044,
+            inset 0 0 10px #ff91b522;
     }
 
     50%{
         box-shadow:
-        0 0 25px #ff69a0bb,
-        0 0 50px #ff69a077,
-        inset 0 0 20px #ff91b544;
+            0 0 25px #ff69a0bb,
+            0 0 50px #ff69a077,
+            inset 0 0 20px #ff91b544;
     }
 }
 
@@ -115,7 +117,7 @@ body:before{
     }
 }
 
-/* ORIGINAL PAGE DESIGN */
+/* ORIGINAL WEBSITE DESIGN */
 
 section{
     min-height:100svh;
@@ -123,7 +125,7 @@ section{
     flex-direction:column;
     align-items:center;
     justify-content:center;
-    padding:65px 24px;
+    padding:120px 24px 65px;
     position:relative;
 }
 
@@ -274,6 +276,8 @@ button:hover,a.next:hover{
     margin-top:40px;
 }
 
+/* MOBILE RESPONSIVENESS */
+
 @media(max-width:480px){
 
     .reasons{
@@ -315,7 +319,7 @@ button:hover,a.next:hover{
 
 <body>
 
-<!-- PERMANENT GLOWING ANNOUNCEMENT WITH WORKING LINK -->
+<!-- NEW WEBSITE LINK: CORRECT AND COMPLETE URL -->
 
 <a class="new-page-banner"
    href="https://zohaibinfosec-cpu.github.io/yup-thats-for-you/updated-Message.html">
@@ -336,7 +340,7 @@ button:hover,a.next:hover{
 
 </a>
 
-<!-- ORIGINAL PAGE -->
+<!-- ORIGINAL INTRODUCTION -->
 
 <section id="start">
 
@@ -357,6 +361,8 @@ button:hover,a.next:hover{
     </a>
 
 </section>
+
+<!-- A LITTLE REMINDER -->
 
 <section id="special">
 
@@ -379,6 +385,8 @@ button:hover,a.next:hover{
     </a>
 
 </section>
+
+<!-- SIX LITTLE PIECES OF LOVE -->
 
 <section id="reasons">
 
@@ -426,6 +434,8 @@ button:hover,a.next:hover{
 
 </section>
 
+<!-- MY WISH FOR YOU -->
+
 <section id="wish">
 
     <div class="eyebrow">
@@ -447,6 +457,8 @@ button:hover,a.next:hover{
     </a>
 
 </section>
+
+<!-- FINAL LOVE LETTER -->
 
 <section id="last">
 
@@ -492,6 +504,8 @@ button:hover,a.next:hover{
 
 </section>
 
+<!-- HEART ANIMATIONS AND INTERACTIONS -->
+
 <script>
 
 function heart(){
@@ -532,7 +546,9 @@ document.querySelectorAll('[data-msg]').forEach(b=>
 
         b.classList.add('open');
 
-        for(let i=0;i<5;i++)heart();
+        for(let i=0;i<5;i++){
+            heart();
+        }
 
     })
 );
@@ -545,7 +561,9 @@ document.getElementById('open').addEventListener('click',function(){
 
     this.textContent='All my love, Maya ♡';
 
-    for(let i=0;i<25;i++)heart();
+    for(let i=0;i<25;i++){
+        heart();
+    }
 
     document.getElementById('letter').scrollIntoView({
         behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',
